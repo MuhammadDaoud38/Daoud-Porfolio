@@ -1,0 +1,45 @@
+.nav {
+  position: relative;
+  z-index: 2;
+  max-width: 1100px;
+  margin: 0 auto;
+  padding: 28px 24px 0;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  font-size: 14px;
+}
+
+.nav-left {
+  color: var(--ink);
+  font-weight: 700;
+}
+
+.nav-pill {
+  display: flex;
+  gap: 24px;
+  background: var(--card);
+  border: 1px solid var(--line);
+  padding: 10px 22px;
+  border-radius: 999px;
+}
+
+.nav-pill a {
+  color: var(--ink);
+  font-weight: 500;
+}
+
+.nav-right {
+  display: flex;
+  gap: 18px;
+  color: var(--ink);
+  font-weight: 700;
+}
+
+@media (max-width: 700px) {
+  .nav {
+    flex-wrap: wrap;
+    gap: 12px;
+    justify-content: center;
+  }
+}

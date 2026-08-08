@@ -1,0 +1,183 @@
+.contact {
+  position: relative;
+  z-index: 2;
+  max-width: 800px;
+  margin: 0 auto;
+  padding: 20px 24px 60px;
+  text-align: center;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.contact h2 {
+  font-family: var(--font-display);
+  font-weight: 600;
+  font-size: clamp(26px, 4vw, 36px);
+  margin: 0 0 28px;
+}
+
+.contact-actions {
+  display: flex;
+  gap: 12px;
+  margin-bottom: 44px;
+}
+
+.pill-outline {
+  background: transparent;
+  color: var(--ink);
+  border: 1px solid var(--line);
+}
+
+.contact-card {
+  width: 100%;
+  background: var(--card);
+  border: 1.5px solid rgba(24, 22, 15, 0.22);
+  border-radius: 22px;
+  padding: 32px;
+  text-align: left;
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+}
+
+.promo-banner {
+  background: var(--ink);
+  color: var(--card);
+  border-radius: 14px;
+  padding: 18px 22px;
+  display: flex;
+  align-items: center;
+  gap: 16px;
+}
+
+.promo-percent {
+  font-family: var(--font-display);
+  font-size: 22px;
+  font-weight: 600;
+  white-space: nowrap;
+}
+
+.promo-text {
+  font-size: 13px;
+  line-height: 1.5;
+  color: rgba(251, 250, 246, 0.75);
+  margin: 0;
+}
+
+.contact-form {
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  text-align: left;
+}
+
+.form-row {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 12px;
+}
+
+.contact-form input,
+.contact-form textarea {
+  width: 100%;
+  border: 1.5px solid rgba(24, 22, 15, 0.22);
+  background: #fff;
+  border-radius: 12px;
+  padding: 13px 16px;
+  font-size: 14px;
+  color: var(--ink);
+  font-family: var(--font-body);
+  resize: vertical;
+}
+
+.contact-form input:focus,
+.contact-form textarea:focus {
+  outline: 2px solid var(--ink);
+  outline-offset: 1px;
+}
+
+.contact-form button {
+  align-self: flex-start;
+  border: none;
+  cursor: pointer;
+}
+
+.status-card {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  justify-content: center;
+  gap: 10px;
+  padding: 20px 4px;
+  animation: fade-in 0.25s ease;
+}
+
+@keyframes fade-in {
+  from {
+    opacity: 0;
+    transform: translateY(6px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.status-icon {
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 18px;
+  font-weight: 700;
+}
+
+.success-card .status-icon {
+  background: rgba(62, 142, 91, 0.14);
+  color: #3E8E5B;
+}
+
+.error-card .status-icon {
+  background: rgba(179, 75, 60, 0.14);
+  color: #B34B3C;
+}
+
+.status-card h3 {
+  font-family: var(--font-display);
+  font-size: 20px;
+  font-weight: 600;
+  margin: 0;
+}
+
+.status-card p {
+  font-size: 14px;
+  color: var(--ink-soft);
+  line-height: 1.6;
+  margin: 0;
+}
+
+@media (max-width: 560px) {
+  .form-row {
+    grid-template-columns: 1fr;
+  }
+
+  .promo-banner {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 6px;
+  }
+
+  .contact-card {
+    padding: 24px 20px;
+  }
+}
+
+.footer {
+  margin-top: 64px;
+  font-size: 12px;
+  color: var(--ink-soft);
+}

@@ -1,0 +1,50 @@
+:root {
+  --bg: #F1EEE6;
+  --bg-soft: #E8E3D8;
+  --ink: #18160F;
+  --ink-soft: #6B6659;
+  --card: #FBFAF6;
+  --line: rgba(24, 22, 15, 0.1);
+  --pill: #18160F;
+  --pill-text: #F1EEE6;
+
+  --glow-1: #E8846B; /* warm clay */
+  --glow-2: #4F9C8C; /* teal */
+  --glow-3: #D9B24C; /* gold */
+
+  --font-display: 'Fraunces', serif;
+  --font-body: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html, body {
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  background: var(--bg);
+  color: var(--ink);
+  font-family: var(--font-body);
+  -webkit-font-smoothing: antialiased;
+  overflow-x: hidden;
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+}
+
+button {
+  font-family: inherit;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  * {
+    animation: none !important;
+    transition: none !important;
+  }
+}
